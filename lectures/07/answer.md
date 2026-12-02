@@ -92,19 +92,19 @@ Bedrock LLM チャットボットが開き、チャットすることはでき�
      - API処理: トークン認証、アプリの処理
      - 推論: LLM API
 1. 月額試算
-     - 質問数　300/月
-     - 入力 2,000 tokens/回 → 0.6M tokens
-     - 出力   500 tokens/回 → 0.15M tokens
-     - 費用　入力: $0.06/1M token, 出力: $0.24/1M token
+     - 質問数　20,000/月
+     - 入力 2,000 tokens/回 → 40 M tokens
+     - 出力   500 tokens/回 → 10 M tokens
+     - 費用(token Amazon Nova 2 Lite) 入力: $0.525/1M token, 出力: $4.375/1M 
 
-     $  推論費用= 0.6 ×　0.06 ドル＋0.15 × .24 ドル（1M token あたり）= 0.072 ドル/月  $
+     $  推論費用= 40 ×　0.525 ドル＋10 × 4.374 ドル（1M token あたり）= 64.75 ドル/月  $
 - AI ツールを使った箇所と、自分で確かめた範囲：
 ```text
 STEP5の手順7がうまく行かなくて、Copilotに原因究明してもらいました。
 ```
 - 気づき・疑問：
 ```text
-正直、実装で変更しょうとすると、もうハードルが高いです。
+problem.mdで片付けが宿題の進め方の前にあって、片づけた後では、terraform state listが実施できなくて、残念です。
 ```
 
 ### 実装 の記録
@@ -149,6 +149,6 @@ STEP5の手順7がうまく行かなくて、Copilotに原因究明してもら�
 <!-- 宿題まで書き終え、もう AWS を使わないと決めたときに片付けて、この欄を書いて push します。
      期限を過ぎても発展を続ける場合は「後で行う」を選んで予定の時期を書き、片付けたらこの欄を書き直して push します。 -->
 
-- 片付けの状況：済 / 後で行う（予定の時期：　　）
-- `terraform destroy` の最後の行：
-- state 用のバケットの削除（`delete-state-bucket.sh` の最後の行。バケット名に含まれるアカウント ID は伏せます）：
+- 片付けの状況：済
+- `terraform destroy` の最後の行：Destroy complete! Resources: 36 destroyed.
+- state 用のバケットの削除（`delete-state-bucket.sh` の最後の行。バケット名に含まれるアカウント ID は伏せます）：バケット simplechat-tfstate-***********-us-east-1 を削除しました。
